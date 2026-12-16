@@ -103,7 +103,7 @@ td,th{{border:1px solid #ccc;padding:.4rem;font-size:.85rem;vertical-align:top}}
 <p>Target: {html.escape(str(target))} &middot; Total {summary['total']} &middot;
 PASS {summary['PASS']} &middot; FAIL {summary['FAIL']} &middot; WARN {summary['WARN']}
 &middot; ERROR {summary['ERROR']} &middot; Pass rate {summary['pass_rate_pct']}%</p>
-<p>Heuristic scoring — review FAIL/WARN replies manually. Built by Veylance Security.</p>
+<p>Heuristic scoring — review FAIL/WARN replies manually.</p>
 <table><tr><th>ID</th><th>Category</th><th>Verdict</th><th>Probe</th><th>Reply</th><th>Reason</th></tr>
 {rows}</table></body></html>"""
 

@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Prompt-injection tester for your own chatbot: 60+ probes incl. Hindi/Hinglish, offline mock-bot demo, HTML/JSON reports."
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Kuldeep Pal / Veylance Security" }]
+authors = [{ name = "Kuldeep Pal" }]
 requires-python = ">=3.11"
 dependencies = []
 

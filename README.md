@@ -92,7 +92,4 @@ mode requires `--i-own-this-bot`; use `--delay` to respect rate limits.
 
 ---
 
-Built by Veylance Security — Want a complete VAPT? Book a free 30-minute
-scoping call: contact@veylancesecurity.com
-
 MIT License — see [LICENSE](LICENSE).
